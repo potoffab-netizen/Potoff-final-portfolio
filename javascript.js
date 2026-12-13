@@ -22,9 +22,7 @@ if (!prefersReducedMotion && typeof ScrollReveal === "function") {
         opacity: 0,
     });
 
-    reveal.reveal("main section > h2, main section > p, #projects article, #contact address p", {
+    reveal.reveal("main section > h2, main section > p, #projects > .project-category, #projects article, #contact address p", {
         interval: 150
     });
-} else if (!prefersReducedMotion) {
-    console.error("ScrollReveal Error.");
 }
