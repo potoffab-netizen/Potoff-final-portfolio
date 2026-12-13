@@ -189,9 +189,9 @@ header #intro p {
    
     border: 2px solid var(--accent-green);
     border-radius: 4px;
-    color: var(--primary-text);
+    color: #30354d;
     cursor: pointer;
-    font: 1 rem;
+    font: 0.85 rem;
     font-weight: normal;
     padding: 5px 10px;
 }
@@ -213,3 +213,34 @@ header #intro p {
 .project-grid figure {
     margin: 0 0 20px;
 }
+/* AI assistance with responsive design*/
+@media (max-width: 450px) {
+    header {
+       padding: 20px;
+    }
+    h1
+    {
+            font-size: 2.5rem;
+        }
+        main {
+            padding: 10px;
+        }
+        main section {
+            padding: 15px;
+        }
+        #projects article {
+            padding: 15px;
+            margin: 15px 0;
+        }
+        nav ul {
+            gap: 15px;
+        }
+
+        @media (max-width: 1000px) {
+           main {
+            max-width: 1500px;
+            margin: 0 auto;
+           }
+           main section {
+            padding: 40px;
+           }
