@@ -191,7 +191,7 @@ header #intro p {
     border-radius: 4px;
     color: #30354d;
     cursor: pointer;
-    font: 0.85 rem;
+    font-size: 0.85rem;
     font-weight: normal;
     padding: 5px 10px;
 }
@@ -214,33 +214,49 @@ header #intro p {
     margin: 0 0 20px;
 }
 /* AI assistance with responsive design*/
+/* AI assistance with responsive design */
 @media (max-width: 450px) {
     header {
-       padding: 20px;
+        padding: 20px;
     }
-    h1
-    {
-            font-size: 2.5rem;
-        }
-        main {
-            padding: 10px;
-        }
-        main section {
-            padding: 15px;
-        }
-        #projects article {
-            padding: 15px;
-            margin: 15px 0;
-        }
-        nav ul {
-            gap: 15px;
-        }
 
-        @media (max-width: 1000px) {
-           main {
-            max-width: 1500px;
-            margin: 0 auto;
-           }
-           main section {
-            padding: 40px;
-           }
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    main section {
+        padding: 15px;
+    }
+
+    #projects article {
+        padding: 15px;
+        margin: 15px 0;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+}
+
+@media (min-width: 1000px) {
+    main {
+        max-width: 1500px;
+        margin: 0 auto;
+    }
+
+    main section {
+        padding: 40px;
+    }
+}
+#projects article h4 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+#projects article h5 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
