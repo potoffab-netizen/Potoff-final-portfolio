@@ -181,14 +181,15 @@ header #intro p {
 }
 
 #dark-mode {
-    background: var(--card-bg);
+    background: #acb593;
+   
     border: 2px solid var(--accent-green);
     border-radius: 4px;
     color: var(--primary-text);
     cursor: pointer;
-    font: inherit;
-    font-weight: bold;
-    padding: 8px 12px;
+    font: 1 rem;
+    font-weight: normal;
+    padding: 5px 10px;
 }
 
 #dark-mode:focus-visible {
