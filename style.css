@@ -202,4 +202,9 @@ header #intro p {
     height: auto;
     object-position: center;
     border-radius: 5px;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+}
+.project-grid figure {
+    margin: 0 0 20px;
 }
